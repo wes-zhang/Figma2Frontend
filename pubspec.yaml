@@ -1,0 +1,28 @@
+name: real_ds
+description: >-
+  Real DS — a Flutter design system package generated from the Figma
+  "Create your property profile" upload dialog flow. Provides design tokens,
+  theming and reusable dialog panel widgets.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+# The Real DS typography is based on the Inter typeface. The bundled variable
+# font ships every weight used by the design system (Regular 400, SemiBold 600).
+flutter:
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: fonts/Inter.ttf
